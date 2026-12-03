@@ -1,0 +1,25 @@
+session_id,participant_role,task_id,time_seconds,outcome,seq_score,critical_incidents,notes
+Pair_01,Participant_1,P1_T1_London,95,Completed smoothly,6,0,Used homepage journey planner straight away; picked cheapest evening train and stopped at sign-in.
+Pair_01,Participant_1,P1_T2_TicketDiff,165,Completed with friction,3,2,Scrolled past comparison table twice; confused Standard Premium with First Class; wanted clearer food info.
+Pair_01,Participant_2,P2_T1_GCHQ,240,Abandoned / Failed,2,4,Did not know GCHQ is near Cheltenham Spa; searched doughnut in station box; hit dead end and timed out.
+Pair_01,Participant_2,P2_T2_ChangeTrain,185,Completed with friction,3,2,Clicked Manage My Booking which required a login; eventually found admin fee rules buried in footer FAQ.
+Pair_02,Participant_1,P1_T1_London,112,Completed smoothly ,6,1,Dismissed cookie banner first; selected off-peak single and stopped at checkout login prompt.
+Pair_02,Participant_1,P1_T2_TicketDiff,195s,Completed with friction,2,3,Had to open three tabs to compare Standard and First Class; said lounge access wording was very unclear.
+Pair_02,Participant_2,P2_T1_GCHQ,210,Completed with friction,4,2,Used Google Maps to find Cheltenham Spa station; noticed Avanti requires an interchange at Birmingham New Street.
+Pair_02,Participant_2,P2_T2_ChangeTrain,240,Abandoned / Failed,1,4,Got stuck between Advance and Off-Peak rules; said 'I still have no idea if my ticket works an hour later'.
+Pair_03,Participant_1,P1_T1_London,78,Completed smoothly,7,0,Found evening departure quickly; liked the clear price grid and stopped before payment.
+Pair_03,Participant_1,P1_T2_TicketDiff,140,Completed with friction,4,1,Clicked small info icon on booking screen; popup did not mention hot food or seating difference clearly.
+Pair_03,Participant_2,P2_T1_GCHQ,190,Completed with friction,4,2,Googled GCHQ postcode straight away; frustrated that journey planner did not accept a postcode.
+Pair_03,Participant_2,P2_T2_ChangeTrain,150,Completed with friction,3,2,Searched help menu for exchange fee; confused whether Advance ticket can be changed before departure.
+Pair_04,Participant_1,P1_T1_London,134,Completed with friction,5,1,Promotional banner pushed the booking widget down; missed seat preference dropdown once.
+Pair_04,Participant_1,P1_T2_TicketDiff,88,Completed with friction,3,1,Finished fast but felt unsure; guessed First Class includes drinks because the page jargon was vague.
+Pair_04,Participant_2,P2_T1_GCHQ,240,Abandoned / Failed,1,5,Tried typing GCHQ and Cheltenham into planner; cookie modal kept lagging; gave up at 4-minute cap.
+Pair_04,Participant_2,P2_T2_ChangeTrain,205,Completed with friction,2,3,Footer link opened a new tab with long policy text; complained about hidden exchange fee.
+Pair_05,Participant_1,P1_T1_London,84,Completed smoothly,6,0,Straightforward journey search; picked evening train and stopped at guest checkout prompt.
+Pair_05,Participant_1,P1_T2_TicketDiff,175,Completed with friction,3,2,Top navigation dropdown was cluttered; found Standard Premium first and thought it was First Class.
+Pair_05,Participant_2,P2_T1_GCHQ,2m 55s,Completed with friction,5,1,Knew GCHQ is in Cheltenham; picked Cheltenham Spa smoothly once Google confirmed the station.
+Pair_05,Participant_2,P2_T2_ChangeTrain,160,Completed with friction,4,2,Found ticket flexibility page through site search; still unclear whether Off-Peak allows any later train.
+Pair_06,Participant_1,P1_T1_London,102,Completed smoothly,6,1,Cookie popup slowed initial click; basket summary was clear before sign-in screen.
+Pair_06,Participant_1,P1_T2_TicketDiff,220,Abandoned / Failed,2,3,Could not locate a direct side-by-side comparison page; gave up scrolling through promotional cards.
+Pair_06,Participant_2,P2_T1_GCHQ,225,Completed with friction,3,3,Checked Google for the doughnut address; confused by Birmingham interchange and CrossCountry leg.
+Pair_06,Participant_2,P2_T2_ChangeTrain,130,Completed smoothly,5,1,Used FAQ search bar for 'change train'; spotted Anytime vs Advance flexibility summary quickly.
