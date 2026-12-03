@@ -1,0 +1,26 @@
+session_id,participant_role,task_id,time_seconds,outcome,seq_score,critical_incidents,notes
+Pair_08,Participant_1,P1_T1_London,107,Completed with friction,4,3,"Double check time, couldn’t find check in button"
+Pair_07,Participant_1,P1_T1_London,194,Completed smoothly,6,2,"processing time after class and taking late time into account, considering how long there for, taking awhile to find trains, first train options pretty good, now picking return ticket, checking how times will work, reading different classes understanding them, gave up after standard as participants preferred, off peak return as cheaper. Chose 6 as ""You should never give anything a 7"""
+Pair_08,Participant_2,P2_T1_GCHQ,111,Completed with friction,3,2,No autocorrect when misspelling station name. Additional search required to find GCHQ.
+Pair_05,Participant_2,P1_T1_London,318,Completed smoothly,7,1,Natural; easy to use; talked throughout
+Pair_01,Participant_1,P1_T1_London,50,Completed smoothly,7,1,pressed on the button to select train ticket type and missed the button
+Pair_08,Participant_1,P1_T2_TicketDiff,59,Completed smoothly,4,1,No unique observation
+Pair_09,Participant_1,P1_T1_London,119,Completed with friction,6,4,"clicked on first ticket that appeared and nothing happened; Redundant ticket type top up; ""Stupid"" price breakdown"
+Pair_06,Participant_1,P1_T1_London,152,Completed with friction,5,4,Only noticed the next page in the corner when flashing red
+Pair_03,Participant_1,P1_T1_London,209,Completed smoothly,6,1,Issues selecting next when selecting journey
+Pair_01,Participant_1,P1_T2_TicketDiff,84,Completed with friction,5,4,was pretty lost a couple of times also picked standard cuz its just a train and less money
+Pair_09,Participant_1,P1_T2_TicketDiff,116,Completed with friction,2,3,Disgust at chatbox popup; Help site did not provide relevant information; Dissapointed
+Pair_08,Participant_2,P2_T2_ChangeTrain,32,Completed smoothly,7,1,Easy navigation.
+Pair_03,Participant_1,P1_T2_TicketDiff,128,Completed smoothly,7,1,Smooth experience
+Pair_07,Participant_2,P1_T1_London,134,Completed smoothly,4,3,"Had to go to an external website to find the location they were looking for as well as find the train station that was the closest to said location that the website covered, couldn't have the highest quality but couldn't when they chose to have a return, they chose the quickest option as that was the easiest to find."
+Pair_06,Participant_1,P1_T2_TicketDiff,10,Completed smoothly,6,1,Was curious on price brackdown
+Pair_05,Participant_2,P1_T2_TicketDiff,65,Completed with friction,7,1,normal; smooth; nateral
+Pair_05,Participant_2,P2_T1_GCHQ,190,Completed with friction,3,4,website cannot handle misspellings well; error screen multiple times when booking at certain station; the not viable station was not specfied and therefore the error was re-attempted to see if it was an error or for a reason
+Pair_05,Participant_2,P2_T2_ChangeTrain,220,Completed with friction,3,2,The button isnt one of the big options which can make it hard to find; ticket faqs are only on help and not on tickets maybe this could be added to tickets to make it more obvious
+Pair_01,Participant_2,P2_T1_GCHQ,128,Completed with friction,2,1,Had to find where gchq was based; tried wrong station; got right station smooth from there
+Pair_07,Participant_1,P1_T2_TicketDiff,286,Completed with friction,6,3,"Checking where they can find ticket types, took them 2 clicks to find tickets explained. First information not useful scrolling for info.; Reading standard, not specific, to broad, more talking about upgrade, no reading first class, forcing first class with upgrade button everywhere, lots more info, with more specific details. Talking about comfort more human than robotic like standard. Different menus for Christmas, weekends, holidays etc, impressed. Now reading lounges section, lots of info, possibly to much. Now reading frequently asked questions, lots of information to read. Tired. Decided to go with first class just because the friends paying as he wouldn't pay that money for a train ticket."
+Pair_03,Participant_2,P2_T1_GCHQ,169,Completed with friction,7,1,Struggled finding where the nearest station was or where GCHQ is
+Pair_09,Participant_2,P2_T1_GCHQ,169,Completed with friction,3,6,"""Where is GCHQ?"";"
+Pair_03,Participant_2,P2_T2_ChangeTrain,47,Completed smoothly,6,1,Didn’t understand what to do at first
+Pair_01,Participant_2,P2_T2_ChangeTrain,188,Completed with friction,1,1,Lost on website
+Pair_09,Participant_2,P2_T2_ChangeTrain,94,Abandoned / Failed,1,2,"Uses help & support;""Annoying I have to use the app"""
